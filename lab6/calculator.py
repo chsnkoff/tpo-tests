@@ -1,0 +1,17 @@
+from math import isqrt
+
+
+class Calculator:
+    def add(self, a, b):
+        return a + b
+
+    def divide(self, a, b):
+        return a / b
+
+    def is_prime_number(self, n):
+        if n < 2:
+            return False
+        for i in range(2, isqrt(n) + 1):
+            if n % i == 0:
+                return False
+        return True
